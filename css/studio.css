@@ -113,3 +113,9 @@
 .lucid-live-preview-body{grid-template-columns:1fr}
 .lucid-live-preview-body aside{max-height:230px}
 }
+
+/* studio panels */
+.studio-code-panel,.studio-preview-panel,.studio-dialog{background:#000!important;border:1px solid #aaa!important}
+
+/* project cards */
+.studio-project-card,.studio-dashboard-card{border:1px solid #333!important}

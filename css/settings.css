@@ -36,3 +36,9 @@
 .settings-content{padding:20px}
 .settings-profile-grid{grid-template-columns:1fr}
 }
+
+/* reviewer detail panel */
+.reviewer-detail{background:#000!important;border:1px solid #aaa!important}
+
+/* settings cards */
+.settings-section-card{border:1px solid #333!important}

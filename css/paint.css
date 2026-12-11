@@ -44,3 +44,6 @@
 .paint-side-panel{max-height:260px}
 .paint-stage{min-height:270px}
 }
+
+/* paint side panel edge */
+.paint-side-panel{background:#000!important;border-left:1px solid #444!important}

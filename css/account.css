@@ -31,3 +31,6 @@
 @media(max-width:600px){.account-auth-card,.account-plan-card{align-items:flex-start;flex-direction:column}
 .lucid-plan-grid{grid-template-columns:1fr}
 }
+
+/* account dialogs need a box */
+.lucid-account-dialog,.lucid-plans-dialog,.lucid-auth-dialog,.lucid-password-reset{background:#000!important;border:1px solid #aaa!important}
