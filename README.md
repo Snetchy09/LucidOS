@@ -64,30 +64,12 @@ The SQL files in `supabase/migrations/` set up the Lucid Store, developer accoun
 
 The frontend currently redirects users back to `https://snetchy09.github.io/LucidOS/` after email sign-up and password recovery, so that URL should be allowed in Supabase authentication settings. If you deploy LucidOS somewhere else, update the redirect URLs in the frontend code too.
 
+
 ### Set up the backend
 
-LucidOS uses a separate backend for publishing apps, uploading packages, reviewer access, and payments:
+LucidOS uses a separate backend for app publishing, package uploads, reviewer access, and payments. The backend source code is currently private, so it isn’t available for public setup.
 
-- https://github.com/Snetchy09/lucid-backend
-- https://lucid-backend.vercel.app
-
-The backend needs these environment variables:
-
-```env
-B2_REGION=your_backblaze_region
-B2_BUCKET_NAME=your_bucket_name
-B2_APPLICATION_KEY_ID=your_application_key_id
-B2_APPLICATION_KEY=your_application_key
-B2_PUBLIC_BASE_URL=https://your-public-bucket-url
-SUPABASE_URL=https://your-project.supabase.co
-SUPABASE_ANON_KEY=your_supabase_anon_key
-LUCID_ORIGIN=https://snetchy09.github.io/LucidOS/
-B2_PRO_MAX_APP_BYTES=your_maximum_package_size
-```
-
-Keep the Backblaze application key and all server-only Supabase credentials private. The `LUCID_ORIGIN` value must match the website allowed by the backend's CORS settings.
-
-The LucidOS+ payment system is still in test mode. Do not enter real payment information while testing.
+You can run the frontend locally without your own backend, but publishing apps and payment features depend on the hosted backend. LucidOS+ payments are in test mode; do not enter real payment information.
 
 ### Build for production
 
